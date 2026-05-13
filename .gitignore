@@ -1,0 +1,11 @@
+*.pyc
+__pycache__/
+*.sqlite3
+.env
+venv/
+.DS_Store
+*.log
+node_modules/
+.vscode/
+.coverage
+htmlcov/
